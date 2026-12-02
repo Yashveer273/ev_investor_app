@@ -1,6 +1,5 @@
 import 'package:ev_investors_app/features/ev_investor/pages/ev_investor_home_page.dart';
-import 'package:ev_investors_app/screens/pages/Home/components/home_controller.dart';
-import 'package:ev_investors_app/screens/pages/Home/home_page.dart';
+
 import 'package:ev_investors_app/screens/pages/Portfolio/portfolio.dart';
 import 'package:ev_investors_app/screens/pages/Profile/profile.dart';
 import 'package:flutter/material.dart';
@@ -36,13 +35,6 @@ class EntryController extends GetxController {
 
 class EntryScreen extends StatelessWidget {
   const EntryScreen({super.key});
-
-  HomeController _resolveHomeController() {
-    if (Get.isRegistered<HomeController>()) {
-      return Get.find<HomeController>();
-    }
-    return Get.put(HomeController());
-  }
 
   @override
   Widget build(BuildContext context) {

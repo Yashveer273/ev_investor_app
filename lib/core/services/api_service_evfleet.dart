@@ -9,9 +9,11 @@ class ApiServiceEvFleet {
   // SERVER CONFIGURATION
   // ==========================================
 
-  static const String vehicleBaseUrl = 'http://192.168.1.8:5003';
-  static const String clusterBaseUrl = 'http://192.168.1.8:5000';
-
+  // static const String vehicleBaseUrl = 'http://192.168.1.5:5003';
+  // static const String clusterBaseUrl = 'http://192.168.1.5:5000';
+  static const String vehicleBaseUrl = 'https://ev.fleet.backend.debatehub.in';
+  static const String clusterBaseUrl =
+      'https://ev.cluster.backend.debatehub.in';
   static const String investorEvBaseUrl = '$vehicleBaseUrl/api/investor_EV';
 
   static const Duration _timeout = Duration(seconds: 10);

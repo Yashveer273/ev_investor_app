@@ -10,7 +10,8 @@ import 'package:image_picker/image_picker.dart';
 import '../../screens/pages/Portfolio/components/portfolio_model.dart';
 import '../../screens/pages/Profile/components/profile_model.dart';
 
-const String kApiBaseUrl = 'http://192.168.1.8:5004/api';
+// const String kApiBaseUrl = 'http://192.168.1.5:5004/api';
+const String kApiBaseUrl = 'https://ev.investor.backend.debatehub.in/api';
 
 class ApiException implements Exception {
   final String message;

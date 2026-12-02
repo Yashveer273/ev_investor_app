@@ -6,11 +6,12 @@
     <uses-permission
         android:name="android.permission.READ_EXTERNAL_STORAGE"
         android:maxSdkVersion="32" />
-
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <!-- यदि कैमरा से फ़ोटो खींचने का विकल्प भी है -->
     <uses-permission android:name="android.permission.CAMERA" />
     <application
-        android:label="ev_investors_app"
+        android:label="Booklynk EV Investors"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

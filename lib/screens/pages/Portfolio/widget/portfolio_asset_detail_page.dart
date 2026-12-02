@@ -693,34 +693,4 @@ class _PortfolioAssetDetailPageState extends State<PortfolioAssetDetailPage> {
       }),
     );
   }
-
-  Widget _graphRangeButton({
-    required String label,
-    required bool selected,
-    required VoidCallback onTap,
-  }) {
-    return SizedBox(
-      height: 34,
-      child: OutlinedButton(
-        onPressed: onTap,
-        style: OutlinedButton.styleFrom(
-          backgroundColor: selected
-              ? AppColors.accentDark
-              : AppColors.background,
-          foregroundColor: selected ? Colors.white : AppColors.textPrimary,
-          side: BorderSide(
-            color: selected ? AppColors.accentDark : AppColors.border,
-          ),
-          padding: const EdgeInsets.symmetric(horizontal: 14),
-          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
-        ),
-        child: Text(
-          label,
-          style: AppTextStyles.badge.copyWith(
-            color: selected ? Colors.white : AppColors.textPrimary,
-          ),
-        ),
-      ),
-    );
-  }
 }
